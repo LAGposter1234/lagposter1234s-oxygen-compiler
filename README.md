@@ -1,2 +1,3 @@
-# lagposter1234s-oxygen-compiler
-a compiled version of one of my languages.
+# Oxygen (lagposter1234's version)
+
+The definitive version of my oxygen
